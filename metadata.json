@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "snow@local.dev",
+                "Name": "Falling Snow"
+            }
+        ],
+        "Description": "Simple falling snow animation over your own wallpaper image or a solid color. Fully configurable for Plasma 6.",
+        "Icon": "weather-snow",
+        "Id": "com.local.fallingsnow",
+        "License": "GPL-2.0-or-later",
+        "Name": "Falling Snow",
+        "Version": "1.0.0",
+        "Website": ""
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}
