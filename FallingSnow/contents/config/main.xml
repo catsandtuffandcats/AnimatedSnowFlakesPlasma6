@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="BackgroundMode" type="Int">
+      <label>Background mode (0=Color, 1=Image)</label>
+      <default>0</default>
+      <min>0</min>
+      <max>1</max>
+    </entry>
+    <entry name="BackgroundColor" type="String">
+      <label>Background color</label>
+      <default>#0a1628</default>
+    </entry>
+    <entry name="ImagePath" type="String">
+      <label>Wallpaper image path</label>
+      <default></default>
+    </entry>
+    <entry name="FillMode" type="Int">
+      <label>Image fill mode</label>
+      <default>2</default>
+      <min>0</min>
+      <max>6</max>
+    </entry>
+    <entry name="SnowAmount" type="Int">
+      <label>Number of snowflakes</label>
+      <default>80</default>
+      <min>10</min>
+      <max>250</max>
+    </entry>
+    <entry name="SnowSize" type="Double">
+      <label>Snowflake size multiplier</label>
+      <default>1.0</default>
+      <min>0.4</min>
+      <max>2.5</max>
+    </entry>
+    <entry name="AnimationSpeed" type="Double">
+      <label>Fall speed</label>
+      <default>1.0</default>
+      <min>0.2</min>
+      <max>3.0</max>
+    </entry>
+    <entry name="WindStrength" type="Double">
+      <label>Wind strength</label>
+      <default>0.4</default>
+      <min>0.0</min>
+      <max>2.0</max>
+    </entry>
+    <entry name="SnowOpacity" type="Double">
+      <label>Snowflake opacity</label>
+      <default>0.85</default>
+      <min>0.2</min>
+      <max>1.0</max>
+    </entry>
+    <entry name="ShowSnow" type="Bool">
+      <label>Show falling snow</label>
+      <default>true</default>
+    </entry>
+    <entry name="SoftGlow" type="Bool">
+      <label>Soft glow on flakes</label>
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>

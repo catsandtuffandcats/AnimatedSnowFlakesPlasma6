@@ -6,7 +6,6 @@ Soft, natural snowflakes drift and fall over your own wallpaper image or a solid
 
 ## Features
 
-- Pure QML – no external binaries required (helper script is a no-op placeholder)
 - Smooth continuous falling snow with wind sway
 - Choose solid color **or** any image as background
 - Image positioning: stretch, crop, fit, tile, pad
