@@ -65,10 +65,10 @@ WallpaperItem {
     }
 
     property bool showSnow: cfgBool("ShowSnow", true)
-    property real animSpeed: Math.max(0.2, Math.min(3.0, cfgReal("AnimationSpeed", 1.0)))
-    property real snowSize: Math.max(0.4, Math.min(2.5, cfgReal("SnowSize", 1.0)))
     property real windStrength: Math.max(0.0, Math.min(2.0, cfgReal("WindStrength", 0.4)))
     property real snowOpacity: Math.max(0.2, Math.min(1.0, cfgReal("SnowOpacity", 0.85)))
+    property real animSpeed: Math.max(0.2, Math.min(3.0, cfgReal("AnimationSpeed", 1.0)))
+    property real snowSize: Math.max(0.4, Math.min(2.5, cfgReal("SnowSize", 1.0)))
     property int snowAmount: Math.max(10, Math.min(250, cfgInt("SnowAmount", 80)))
     property int backgroundMode: cfgInt("BackgroundMode", 0)
     property string backgroundColor: cfgString("BackgroundColor", "#0a1628")
@@ -136,16 +136,12 @@ WallpaperItem {
     }
 
     function FallingSnow() {
-        // Normalize file:// URL → absolute path
         var path = scriptPath
         if (path.indexOf("file://") === 0)
             path = path.substring(7)
             // rare: file://localhost/...
             if (path.indexOf("localhost/") === 0)
                 path = path.substring(9)
-
-                console.log("snow_fall scriptPath raw:", scriptPath)
-                console.log("snow_fall scriptPath resolved:", path)
 
                 if (!path || path.length < 2) {
                     console.log("snow_fall: empty path, abort")
@@ -158,7 +154,7 @@ WallpaperItem {
                 executable.exec(cmd)
     }
 
-    // ── Full-bleed stage ────────────────────────────────────────────
+    // 
     Rectangle {
         id: stage
         anchors.fill: parent
