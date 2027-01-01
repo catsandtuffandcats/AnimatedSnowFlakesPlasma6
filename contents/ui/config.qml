@@ -12,14 +12,15 @@ Kirigami.FormLayout {
     property alias cfg_BackgroundMode: modeCombo.currentIndex
     property alias cfg_BackgroundColor: bgColorButton.color
     property alias cfg_ImagePath: imagePathField.text
+    property alias cfg_SnowOpacity: opacitySlider.value
+    property alias cfg_ShowSnow: showSnowCheck.checked
+    property alias cfg_SoftGlow: softGlowCheck.checked
     property alias cfg_FillMode: fillModeCombo.currentIndex
     property alias cfg_SnowAmount: snowAmountSpin.value
     property alias cfg_SnowSize: sizeSlider.value
     property alias cfg_AnimationSpeed: speedSlider.value
     property alias cfg_WindStrength: windSlider.value
-    property alias cfg_SnowOpacity: opacitySlider.value
-    property alias cfg_ShowSnow: showSnowCheck.checked
-    property alias cfg_SoftGlow: softGlowCheck.checked
+    
 
     ComboBox {
         id: modeCombo
