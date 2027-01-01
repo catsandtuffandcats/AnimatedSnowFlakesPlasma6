@@ -4,7 +4,7 @@ set -eu
 ROOT="$(CDPATH= cd -- "$(dirname "$0")" && pwd)"
 DEST="${HOME}/.local/share/plasma/wallpapers/com.local.fallingsnow"
 
-chmod +x "${ROOT}/contents/code/tree_animation.sh"
+chmod +x "${ROOT}/contents/code/falling_snow.sh"
 mkdir -p "${HOME}/.local/share/plasma/wallpapers"
 rm -rf "${DEST}"
 cp -a "${ROOT}" "${DEST}"
